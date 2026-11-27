@@ -1,4 +1,4 @@
-# MLXNet
+# MLXNet 0.40.68 (experimental)
 
 **Distributed, fully local LLM inference for Apple Silicon Macs.**
 
